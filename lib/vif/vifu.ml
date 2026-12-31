@@ -288,7 +288,7 @@ let wshandler daemon fn ?stop flow =
   in
   Mhttp_server.Websocket.upgrade ?stop ~fn flow
 
-let limit = Some 0x20000
+let limit = Some 0x80000
 (* NOTE(dinosaure): see [Mhttp_client.ml:limit]. *)
 
 let process cfg server tcpv4 user's_value ready (fn, wsfn) =
